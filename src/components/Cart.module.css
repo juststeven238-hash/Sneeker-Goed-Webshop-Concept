@@ -1,0 +1,194 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  z-index: 200;
+  display: flex;
+  justify-content: flex-end;
+  pointer-events: none;
+  transition: background 0.25s;
+}
+
+.overlay.open {
+  background: rgba(0, 0, 0, 0.5);
+  pointer-events: all;
+}
+
+.panel {
+  background: var(--wit);
+  width: 420px;
+  max-width: 95vw;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.25s ease;
+  overflow: hidden;
+}
+
+.overlay.open .panel {
+  transform: translateX(0);
+  animation: slideInRight 0.25s ease;
+}
+
+.header {
+  background: var(--groen);
+  color: white;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.titel {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.sluitBtn {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  border-radius: var(--radius-sm);
+  color: white;
+  padding: 6px 12px;
+  font-size: 14px;
+  transition: background 0.15s;
+}
+
+.sluitBtn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.body {
+  flex: 1;
+  padding: 16px 20px;
+  overflow-y: auto;
+}
+
+.leeg {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--tekst-licht);
+}
+
+.leegIcon {
+  font-size: 56px;
+  margin-bottom: 14px;
+}
+
+.leeg p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rand);
+  animation: fadeInUp 0.2s ease;
+}
+
+.itemEmoji {
+  font-size: 34px;
+  flex-shrink: 0;
+}
+
+.itemInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.itemNaam {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--tekst);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.itemStaat {
+  font-size: 12px;
+  color: var(--tekst-licht);
+  margin: 2px 0;
+}
+
+.itemPrijs {
+  font-size: 15px;
+  color: var(--groen);
+  font-weight: 700;
+}
+
+.removeBtn {
+  background: none;
+  border: 1px solid var(--rand);
+  border-radius: var(--radius-sm);
+  padding: 4px 10px;
+  font-size: 12px;
+  color: var(--tekst-licht);
+  flex-shrink: 0;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.removeBtn:hover {
+  border-color: #e24b4a;
+  color: #a32d2d;
+}
+
+.footer {
+  background: var(--creme);
+  border-top: 1.5px solid var(--rand);
+  padding: 20px 24px;
+  flex-shrink: 0;
+}
+
+.totaalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 14px;
+}
+
+.totaalRow span {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--tekst);
+}
+
+.totaalBedrag {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--groen) !important;
+}
+
+.demoMelding {
+  background: var(--geel-pale);
+  border: 1px solid var(--geel);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font-size: 12px;
+  color: var(--warm-bruin);
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+.bestelBtn {
+  width: 100%;
+  background: var(--groen);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: background 0.15s;
+}
+
+.bestelBtn:hover {
+  background: var(--groen-licht);
+}

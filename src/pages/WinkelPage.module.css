@@ -1,0 +1,110 @@
+.infoStrip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.infoCard {
+  background: var(--wit);
+  border: 1px solid var(--rand);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  animation: fadeInUp 0.4s ease both;
+}
+
+.infoIcon {
+  font-size: 22px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.infoTitel {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--groen);
+  margin-bottom: 4px;
+}
+
+.infoTekst {
+  font-size: 12px;
+  color: var(--tekst-licht);
+  line-height: 1.5;
+}
+
+.assortiment {
+  margin-bottom: 48px;
+}
+
+.sectieHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.sectieTitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--tekst);
+}
+
+.sectieInfo {
+  font-size: 14px;
+  color: var(--tekst-licht);
+}
+
+.filterBar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  background: var(--wit);
+  border: 1px solid var(--rand);
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--tekst-licht);
+  transition: all 0.15s;
+}
+
+.chip:hover {
+  border-color: var(--groen);
+  color: var(--groen);
+}
+
+.chip.active {
+  background: var(--groen);
+  color: white;
+  border-color: var(--groen);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 800px) {
+  .infoStrip {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .infoStrip {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
